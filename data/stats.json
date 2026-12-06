@@ -1,0 +1,246 @@
+{
+ "updated": "2026-12-06T13:25:14Z",
+ "count": 23988,
+ "per_provider": {
+  "amz": {
+   "name": "Amazon Video",
+   "movies": 4229,
+   "shows": 184
+  },
+  "itu": {
+   "name": "Apple TV Store",
+   "movies": 4052,
+   "shows": 0
+  },
+  "cda": {
+   "name": "CDA Premium",
+   "movies": 2864,
+   "shows": 610
+  },
+  "nfx": {
+   "name": "Netflix",
+   "movies": 1779,
+   "shows": 1537
+  },
+  "wki": {
+   "name": "Rakuten TV",
+   "movies": 3275,
+   "shows": 32
+  },
+  "pwp": {
+   "name": "Pilot WP",
+   "movies": 3145,
+   "shows": 127
+  },
+  "plp": {
+   "name": "Player",
+   "movies": 2669,
+   "shows": 598
+  },
+  "plx": {
+   "name": "Plex",
+   "movies": 2342,
+   "shows": 320
+  },
+  "prv": {
+   "name": "Amazon Prime Video",
+   "movies": 1602,
+   "shows": 843
+  },
+  "dnp": {
+   "name": "Disney Plus",
+   "movies": 1514,
+   "shows": 904
+  },
+  "mxx": {
+   "name": "HBO Max",
+   "movies": 1333,
+   "shows": 1057
+  },
+  "pmc": {
+   "name": "Premiery Canal+",
+   "movies": 2209,
+   "shows": 1
+  },
+  "vtp": {
+   "name": "TVP",
+   "movies": 1500,
+   "shows": 384
+  },
+  "pbg": {
+   "name": "Polsat Box Go",
+   "movies": 1611,
+   "shows": 163
+  },
+  "jfb": {
+   "name": "JustWatch TV Beta",
+   "movies": 1316,
+   "shows": 58
+  },
+  "cru": {
+   "name": "Crunchyroll",
+   "movies": 103,
+   "shows": 1081
+  },
+  "cpr": {
+   "name": "CANAL+",
+   "movies": 987,
+   "shows": 105
+  },
+  "sst": {
+   "name": "SkyShowtime",
+   "movies": 567,
+   "shows": 368
+  },
+  "sml": {
+   "name": "Sky Showtime Amazon Channel",
+   "movies": 530,
+   "shows": 353
+  },
+  "fmz": {
+   "name": "Filmzie",
+   "movies": 823,
+   "shows": 0
+  },
+  "flb": {
+   "name": "FILMBOX+ Stream",
+   "movies": 715,
+   "shows": 62
+  },
+  "cbo": {
+   "name": "Cinobo",
+   "movies": 748,
+   "shows": 27
+  },
+  "afx": {
+   "name": "Artiflix",
+   "movies": 523,
+   "shows": 0
+  },
+  "snx": {
+   "name": "Sun Nxt",
+   "movies": 385,
+   "shows": 20
+  },
+  "bsm": {
+   "name": "Bloodstream",
+   "movies": 398,
+   "shows": 0
+  },
+  "ctx": {
+   "name": "Cultpix",
+   "movies": 388,
+   "shows": 2
+  },
+  "atp": {
+   "name": "Apple TV",
+   "movies": 122,
+   "shows": 224
+  },
+  "mbi": {
+   "name": "MUBI",
+   "movies": 251,
+   "shows": 2
+  },
+  "gdc": {
+   "name": "GuideDoc",
+   "movies": 247,
+   "shows": 0
+  },
+  "mgl": {
+   "name": "Magellan TV",
+   "movies": 101,
+   "shows": 112
+  },
+  "mvm": {
+   "name": "MovieMe",
+   "movies": 151,
+   "shows": 0
+  },
+  "hay": {
+   "name": "Hayu",
+   "movies": 0,
+   "shows": 142
+  },
+  "fod": {
+   "name": "FOUND TV",
+   "movies": 101,
+   "shows": 1
+  },
+  "hoc": {
+   "name": "Hoichoi",
+   "movies": 35,
+   "shows": 49
+  },
+  "sha": {
+   "name": "Shahid VIP",
+   "movies": 18,
+   "shows": 65
+  },
+  "cts": {
+   "name": "Curiosity Stream",
+   "movies": 23,
+   "shows": 44
+  },
+  "dsv": {
+   "name": "DOCSVILLE",
+   "movies": 56,
+   "shows": 1
+  },
+  "pij": {
+   "name": "Pijama Films",
+   "movies": 50,
+   "shows": 0
+  },
+  "eve": {
+   "name": "Eventive",
+   "movies": 48,
+   "shows": 0
+  },
+  "wow": {
+   "name": "WOW Presents Plus",
+   "movies": 4,
+   "shows": 43
+  },
+  "dkk": {
+   "name": "Dekkoo",
+   "movies": 35,
+   "shows": 10
+  },
+  "trs": {
+   "name": "True Story",
+   "movies": 45,
+   "shows": 0
+  },
+  "kbo": {
+   "name": "KableOne",
+   "movies": 32,
+   "shows": 2
+  },
+  "art": {
+   "name": "Arte",
+   "movies": 20,
+   "shows": 9
+  },
+  "atf": {
+   "name": "Artify",
+   "movies": 13,
+   "shows": 0
+  },
+  "bhd": {
+   "name": "BroadwayHD",
+   "movies": 11,
+   "shows": 0
+  },
+  "cfp": {
+   "name": "CaixaForum+",
+   "movies": 3,
+   "shows": 0
+  },
+  "jfl": {
+   "name": "Jolt Film",
+   "movies": 2,
+   "shows": 0
+  }
+ }
+}
