@@ -68,6 +68,60 @@ def fetch_list(filt, cap):
         time.sleep(PAUSE)
     return out[:cap]
 
+def write_news(index_path):
+    """Mały plik nowości (ostatnie 120 dni, abonament/za darmo) – do PWA, bez całego katalogu."""
+    with open(index_path, encoding="utf-8") as f:
+        idx = json.load(f)
+    try:
+        today = datetime.datetime.now(datetime.timezone.utc).astimezone(
+            datetime.timezone(datetime.timedelta(hours=1))  # CET; w lecie CEST jest OK z przesunięciem dziennym
+        ).date()
+    except Exception:
+        today = datetime.datetime.now(datetime.timezone.utc).date()
+    # dokładniej: Europe/Warsaw, jeśli dostępne
+    try:
+        from zoneinfo import ZoneInfo
+        today = datetime.datetime.now(ZoneInfo("Europe/Warsaw")).date()
+    except Exception:
+        pass
+    recent = today - datetime.timedelta(days=120)
+    def ymd(d):
+        return d.year * 10000 + d.month * 100 + d.day
+    lo, hi = ymd(recent), ymd(today)
+    modes = ["sub", "free", "ads", "rent", "buy"]
+    provs = idx["providers"]
+    items, used = [], set()
+    for a in idx["items"]:
+        num, title, orig, year, typ, poster, imdb, date, offers = a
+        if not date or date < lo or date > hi:
+            continue
+        if not any((o & 7) <= 2 for o in offers):
+            continue
+        offs, seen = [], set()
+        for o in offers:
+            p, t = o >> 3, o & 7
+            if t > 2 or p in seen:
+                continue
+            seen.add(p); used.add(p)
+            pr = provs[p]
+            offs.append({"id": pr["id"], "name": pr["name"], "mode": modes[t]})
+        y, m, d = date // 10000, (date // 100) % 100, date % 100
+        items.append({
+            "id": ("ts" if typ else "tm") + str(num), "title": title, "orig": orig or "",
+            "year": year or 0, "type": "serial" if typ else "film", "poster": poster or 0,
+            "imdb": imdb, "date": f"{y:04d}-{m:02d}-{d:02d}", "offers": offs,
+        })
+    news_path = os.path.join(os.path.dirname(index_path), "new.json")
+    payload = {
+        "updated": idx.get("updated"), "source": "JustWatch", "window_days": 120,
+        "from": recent.isoformat(), "to": today.isoformat(), "count": len(items),
+        "providers": [provs[i] for i in sorted(used)], "items": items,
+    }
+    with open(news_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Nowości: {len(items)} tytułów → {news_path}")
+
+
 def main():
     pk = gql(Q_PACKAGES)
     if not pk: sys.exit("Nie udało się pobrać listy dostawców z JustWatch")
@@ -177,6 +231,7 @@ def main():
     with open(os.path.join(DATA, "stats.json"), "w", encoding="utf-8") as f:
         json.dump({"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(items), "per_provider": dict(sorted(stats.items(), key=lambda kv: -(kv[1]["movies"] + kv[1]["shows"])))}, f, ensure_ascii=False, indent=1)
     print(f"OK: {len(items)} tytułów, {len(provs)} dostawców, {len(chunks)} paczek szczegółów")
+    write_news(idx_path)
 
 if __name__ == "__main__":
     main()
