@@ -21,8 +21,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test dostępu do JustWatch
+        run: |
+          curl -sS -m 30 -o /tmp/probe.json -w 'HTTP %{http_code} w %{time_total}s\n' -X POST https://apis.justwatch.com/graphql -H 'content-type: application/json' -H 'user-agent: Mozilla/5.0 (gdzie-obejrzec catalog builder)' --data '{"query":"{ packages(country: PL, platform: WEB){ shortName } }"}' || true
+          head -c 300 /tmp/probe.json || true
       - name: Zbuduj katalog (JustWatch, bez klucza API)
-        run: python scripts/build_catalog.py
+        run: python -u scripts/build_catalog.py
       - name: Zapisz zmiany
         run: |
           git config user.name "github-actions[bot]"

@@ -23,7 +23,7 @@ def gql(query, variables=None, tries=5):
     for i in range(tries):
         try:
             req = urllib.request.Request(API, data=body, headers={"content-type": "application/json", "user-agent": "Mozilla/5.0 (gdzie-obejrzec catalog builder)"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=30) as r:
                 d = json.load(r)
             if d.get("errors") and not d.get("data"):
                 raise RuntimeError(str(d["errors"])[:300])
@@ -33,6 +33,8 @@ def gql(query, variables=None, tries=5):
             print(f"  ! błąd zapytania ({e}); ponawiam za {wait}s", file=sys.stderr)
             time.sleep(wait)
     errors += 1
+    if errors >= 8:
+        sys.exit('JustWatch nie odpowiada (za dużo nieudanych zapytań) – przerywam bez zapisu')
     return None
 
 Q_PACKAGES = "query{ packages(country: PL, platform: WEB){ clearName shortName monetizationTypes } }"
