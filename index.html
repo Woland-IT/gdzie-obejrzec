@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gdzie obejrzeć? Filmy i seriale online w Polsce</title>
+  <meta name="description" content="Wyszukiwarka filmów i seriali: sprawdź, gdzie obejrzeć je online w Polsce – Netflix, Max, Disney+, Prime Video, SkyShowtime, Player, Canal+, Apple TV, CDA Premium i inne.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23111%27/%3E%3Cpath d=%27M12 9l11 7-11 7z%27 fill=%27%23fff%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Gdzie obejrzeć?</h1>
+      <p class="lead">Filmy i seriale online w Polsce: abonament, wypożyczenie, zakup.</p>
+      <div class="searchbox">
+        <input id="q" type="search" placeholder="Wpisz tytuł, np. Wiedźmin, Dune, Chłopi…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Szukaj filmu lub serialu" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" enterkeyhint="search">
+        <ul id="sugg" role="listbox" hidden></ul>
+      </div>
+      <p class="meta" id="meta">Wczytuję katalog…</p>
+    </header>
+
+    <section class="filters" aria-label="Filtry">
+      <div class="row" id="f-type" role="group" aria-label="Rodzaj"></div>
+      <div class="row" id="f-offer" role="group" aria-label="Typ dostępu"></div>
+      <div class="row chips" id="f-prov" role="group" aria-label="Serwis"></div>
+      <div class="row">
+        <label class="lbl" for="sort">Sortuj:</label>
+        <select id="sort">
+          <option value="pop">popularność</option>
+          <option value="new">najnowsze</option>
+          <option value="imdb">ocena IMDb</option>
+          <option value="az">alfabetycznie (A–Z)</option>
+        </select>
+        <button type="button" class="reset" id="reset" hidden>Wyczyść filtry</button>
+      </div>
+    </section>
+
+    <div id="app" aria-live="polite"></div>
+
+    <footer>
+      <p>Dane o dostępności pochodzą z <a href="https://www.justwatch.com/pl" target="_blank" rel="noopener">JustWatch</a> (nieoficjalny, publiczny interfejs; plakaty i opisy również). Katalog obejmuje kilka tysięcy najpopularniejszych tytułów i odświeża się automatycznie codziennie – oferta serwisów i ceny mogą się zmienić, zanim to zauważymy, więc przed zakupem sprawdź je u dostawcy.</p>
+      <p class="promo">Strona stworzona przez <a href="https://linktr.ee/czas" target="_blank" rel="noopener">WolandIT</a> • <a href="https://po1.pl" target="_blank" rel="noopener">po1.pl</a> • strony internetowe i branding</p>
+      <p class="promo">Aplikacja Sagitta – oficjalna aplikacja klubu KMF Sagitta: kalendarz fantasy, książka dnia i spotkania → <a href="https://play.google.com/store/apps/details?id=pl.kmfsagitta.sagitta_fandom_new" target="_blank" rel="noopener">Google Play</a></p>
+    </footer>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title">
+      <button type="button" class="close" id="m-close" aria-label="Zamknij">×</button>
+      <div id="m-body"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
