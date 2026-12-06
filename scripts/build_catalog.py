@@ -120,6 +120,10 @@ def write_news(index_path):
     with open(news_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
     print(f"Nowości: {len(items)} tytułów → {news_path}")
+    meta_path = os.path.join(os.path.dirname(index_path), "providers.json")
+    with open(meta_path, "w", encoding="utf-8") as f:
+        json.dump({"updated": idx.get("updated"), "chunks": idx.get("chunks"), "providers": idx["providers"]}, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Dostawcy: {len(idx['providers'])} → {meta_path}")
 
 
 def main():
