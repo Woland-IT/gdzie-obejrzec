@@ -9,6 +9,7 @@ DATA = os.path.join(HERE, "..", "data")
 CAP = int(os.environ.get("CAP_PER_PROVIDER_TYPE", "1500"))   # maks. tytułów na (dostawca, typ)
 GLOBAL_CAP = int(os.environ.get("GLOBAL_CAP", "2500"))       # maks. tytułów w rankingu globalnym na typ
 CHUNKS = 128
+PAUSE = float(os.environ.get('REQUEST_PAUSE', '0.5'))  # przerwa między stronami wyników
 PAGE = 100
 MIN_RATIO = 0.7                                              # zabezpieczenie przed „wyczyszczeniem” katalogu
 SKIP_PACKAGES = {"cct", "hlo", "mko"}                        # kina – to nie jest „online”
@@ -17,10 +18,12 @@ TCODE = {"FLATRATE": 0, "FREE": 1, "ADS": 2, "RENT": 3, "BUY": 4}
 QUALITY = {"SD": 1, "HD": 2, "_4K": 3}
 errors = 0
 
-def gql(query, variables=None, tries=5):
+def gql(query, variables=None, tries=8):
+    """Zapytanie GraphQL z cierpliwym ponawianiem (JustWatch potrafi zwracać 429 dla wspólnych adresów IP runnerów)."""
     global errors
     body = json.dumps({"query": query, "variables": variables or {}}).encode()
     for i in range(tries):
+        wait = min(2 ** i, 20)
         try:
             req = urllib.request.Request(API, data=body, headers={"content-type": "application/json", "user-agent": "Mozilla/5.0 (gdzie-obejrzec catalog builder)"})
             with urllib.request.urlopen(req, timeout=30) as r:
@@ -28,12 +31,17 @@ def gql(query, variables=None, tries=5):
             if d.get("errors") and not d.get("data"):
                 raise RuntimeError(str(d["errors"])[:300])
             return d["data"]
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                ra = e.headers.get("Retry-After") if e.headers else None
+                wait = min(int(ra), 180) if ra and ra.isdigit() else min(30 * (i + 1), 180)
+            print(f"  ! HTTP {e.code}; ponawiam za {wait}s", file=sys.stderr, flush=True)
+            time.sleep(wait)
         except (urllib.error.URLError, RuntimeError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
-            wait = 2 ** i
-            print(f"  ! błąd zapytania ({e}); ponawiam za {wait}s", file=sys.stderr)
+            print(f"  ! błąd zapytania ({e}); ponawiam za {wait}s", file=sys.stderr, flush=True)
             time.sleep(wait)
     errors += 1
-    if errors >= 8:
+    if errors >= 6:
         sys.exit('JustWatch nie odpowiada (za dużo nieudanych zapytań) – przerywam bez zapisu')
     return None
 
@@ -57,7 +65,7 @@ def fetch_list(filt, cap):
         out += [e["node"] for e in pt["edges"]]
         if not pt["pageInfo"]["hasNextPage"]: break
         after = pt["pageInfo"]["endCursor"]
-        time.sleep(0.15)
+        time.sleep(PAUSE)
     return out[:cap]
 
 def main():
