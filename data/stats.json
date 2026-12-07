@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-06T13:25:14Z",
- "count": 23988,
+ "updated": "2026-12-07T04:43:07Z",
+ "count": 24035,
  "per_provider": {
   "amz": {
    "name": "Amazon Video",
-   "movies": 4229,
+   "movies": 4226,
    "shows": 184
   },
   "itu": {
    "name": "Apple TV Store",
-   "movies": 4052,
+   "movies": 4063,
    "shows": 0
   },
   "cda": {
    "name": "CDA Premium",
-   "movies": 2864,
+   "movies": 2863,
    "shows": 610
   },
   "nfx": {
    "name": "Netflix",
    "movies": 1779,
-   "shows": 1537
+   "shows": 1538
   },
   "wki": {
    "name": "Rakuten TV",
-   "movies": 3275,
+   "movies": 3276,
    "shows": 32
   },
   "pwp": {
    "name": "Pilot WP",
-   "movies": 3145,
-   "shows": 127
+   "movies": 3146,
+   "shows": 130
   },
   "plp": {
    "name": "Player",
@@ -39,7 +39,7 @@
   },
   "plx": {
    "name": "Plex",
-   "movies": 2342,
+   "movies": 2360,
    "shows": 320
   },
   "prv": {
@@ -59,7 +59,7 @@
   },
   "pmc": {
    "name": "Premiery Canal+",
-   "movies": 2209,
+   "movies": 2212,
    "shows": 1
   },
   "vtp": {
@@ -84,23 +84,23 @@
   },
   "cpr": {
    "name": "CANAL+",
-   "movies": 987,
+   "movies": 985,
    "shows": 105
   },
   "sst": {
    "name": "SkyShowtime",
-   "movies": 567,
-   "shows": 368
-  },
-  "sml": {
-   "name": "Sky Showtime Amazon Channel",
-   "movies": 530,
-   "shows": 353
+   "movies": 564,
+   "shows": 367
   },
   "fmz": {
    "name": "Filmzie",
-   "movies": 823,
+   "movies": 910,
    "shows": 0
+  },
+  "sml": {
+   "name": "Sky Showtime Amazon Channel",
+   "movies": 527,
+   "shows": 353
   },
   "flb": {
    "name": "FILMBOX+ Stream",
@@ -139,7 +139,7 @@
   },
   "mbi": {
    "name": "MUBI",
-   "movies": 251,
+   "movies": 252,
    "shows": 2
   },
   "gdc": {
@@ -187,6 +187,11 @@
    "movies": 56,
    "shows": 1
   },
+  "wow": {
+   "name": "WOW Presents Plus",
+   "movies": 4,
+   "shows": 47
+  },
   "pij": {
    "name": "Pijama Films",
    "movies": 50,
@@ -194,13 +199,8 @@
   },
   "eve": {
    "name": "Eventive",
-   "movies": 48,
+   "movies": 47,
    "shows": 0
-  },
-  "wow": {
-   "name": "WOW Presents Plus",
-   "movies": 4,
-   "shows": 43
   },
   "dkk": {
    "name": "Dekkoo",
@@ -214,12 +214,12 @@
   },
   "kbo": {
    "name": "KableOne",
-   "movies": 32,
+   "movies": 33,
    "shows": 2
   },
   "art": {
    "name": "Arte",
-   "movies": 20,
+   "movies": 19,
    "shows": 9
   },
   "atf": {
