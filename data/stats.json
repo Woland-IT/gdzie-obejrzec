@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-07T04:43:07Z",
- "count": 24035,
+ "updated": "2026-12-08T04:41:15Z",
+ "count": 23979,
  "per_provider": {
   "amz": {
    "name": "Amazon Video",
-   "movies": 4226,
+   "movies": 4236,
    "shows": 184
   },
   "itu": {
    "name": "Apple TV Store",
-   "movies": 4063,
+   "movies": 4057,
    "shows": 0
   },
   "cda": {
    "name": "CDA Premium",
-   "movies": 2863,
-   "shows": 610
+   "movies": 2867,
+   "shows": 611
   },
   "nfx": {
    "name": "Netflix",
-   "movies": 1779,
+   "movies": 1778,
    "shows": 1538
   },
   "wki": {
@@ -29,23 +29,23 @@
   },
   "pwp": {
    "name": "Pilot WP",
-   "movies": 3146,
+   "movies": 3144,
    "shows": 130
   },
   "plp": {
    "name": "Player",
-   "movies": 2669,
-   "shows": 598
+   "movies": 2675,
+   "shows": 599
   },
   "plx": {
    "name": "Plex",
-   "movies": 2360,
-   "shows": 320
+   "movies": 2342,
+   "shows": 321
   },
   "prv": {
    "name": "Amazon Prime Video",
-   "movies": 1602,
-   "shows": 843
+   "movies": 1601,
+   "shows": 842
   },
   "dnp": {
    "name": "Disney Plus",
@@ -54,22 +54,22 @@
   },
   "mxx": {
    "name": "HBO Max",
-   "movies": 1333,
-   "shows": 1057
+   "movies": 1331,
+   "shows": 1059
   },
   "pmc": {
    "name": "Premiery Canal+",
-   "movies": 2212,
+   "movies": 2214,
    "shows": 1
   },
   "vtp": {
    "name": "TVP",
-   "movies": 1500,
-   "shows": 384
+   "movies": 1501,
+   "shows": 385
   },
   "pbg": {
    "name": "Polsat Box Go",
-   "movies": 1611,
+   "movies": 1612,
    "shows": 163
   },
   "jfb": {
@@ -84,23 +84,23 @@
   },
   "cpr": {
    "name": "CANAL+",
-   "movies": 985,
-   "shows": 105
+   "movies": 986,
+   "shows": 107
   },
   "sst": {
    "name": "SkyShowtime",
    "movies": 564,
-   "shows": 367
-  },
-  "fmz": {
-   "name": "Filmzie",
-   "movies": 910,
-   "shows": 0
+   "shows": 369
   },
   "sml": {
    "name": "Sky Showtime Amazon Channel",
    "movies": 527,
    "shows": 353
+  },
+  "fmz": {
+   "name": "Filmzie",
+   "movies": 811,
+   "shows": 0
   },
   "flb": {
    "name": "FILMBOX+ Stream",
@@ -110,7 +110,7 @@
   "cbo": {
    "name": "Cinobo",
    "movies": 748,
-   "shows": 27
+   "shows": 28
   },
   "afx": {
    "name": "Artiflix",
@@ -119,7 +119,7 @@
   },
   "snx": {
    "name": "Sun Nxt",
-   "movies": 385,
+   "movies": 384,
    "shows": 20
   },
   "bsm": {
@@ -129,7 +129,7 @@
   },
   "ctx": {
    "name": "Cultpix",
-   "movies": 388,
+   "movies": 389,
    "shows": 2
   },
   "atp": {
@@ -144,13 +144,13 @@
   },
   "gdc": {
    "name": "GuideDoc",
-   "movies": 247,
+   "movies": 248,
    "shows": 0
   },
   "mgl": {
    "name": "Magellan TV",
-   "movies": 101,
-   "shows": 112
+   "movies": 105,
+   "shows": 90
   },
   "mvm": {
    "name": "MovieMe",
@@ -167,15 +167,15 @@
    "movies": 101,
    "shows": 1
   },
+  "sha": {
+   "name": "Shahid VIP",
+   "movies": 19,
+   "shows": 65
+  },
   "hoc": {
    "name": "Hoichoi",
    "movies": 35,
    "shows": 49
-  },
-  "sha": {
-   "name": "Shahid VIP",
-   "movies": 18,
-   "shows": 65
   },
   "cts": {
    "name": "Curiosity Stream",
@@ -199,7 +199,7 @@
   },
   "eve": {
    "name": "Eventive",
-   "movies": 47,
+   "movies": 48,
    "shows": 0
   },
   "dkk": {
@@ -212,6 +212,11 @@
    "movies": 45,
    "shows": 0
   },
+  "bhd": {
+   "name": "BroadwayHD",
+   "movies": 35,
+   "shows": 1
+  },
   "kbo": {
    "name": "KableOne",
    "movies": 33,
@@ -219,7 +224,7 @@
   },
   "art": {
    "name": "Arte",
-   "movies": 19,
+   "movies": 18,
    "shows": 9
   },
   "atf": {
@@ -227,14 +232,9 @@
    "movies": 13,
    "shows": 0
   },
-  "bhd": {
-   "name": "BroadwayHD",
-   "movies": 11,
-   "shows": 0
-  },
   "cfp": {
    "name": "CaixaForum+",
-   "movies": 3,
+   "movies": 4,
    "shows": 0
   },
   "jfl": {
