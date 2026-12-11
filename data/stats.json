@@ -1,80 +1,80 @@
 {
- "updated": "2026-12-10T04:47:58Z",
- "count": 24013,
+ "updated": "2026-12-11T04:47:13Z",
+ "count": 23964,
  "per_provider": {
   "amz": {
    "name": "Amazon Video",
-   "movies": 4219,
+   "movies": 4214,
    "shows": 183
   },
   "itu": {
    "name": "Apple TV Store",
-   "movies": 4072,
+   "movies": 4058,
    "shows": 0
   },
   "cda": {
    "name": "CDA Premium",
-   "movies": 2850,
-   "shows": 611
+   "movies": 2844,
+   "shows": 612
   },
   "nfx": {
    "name": "Netflix",
-   "movies": 1779,
-   "shows": 1539
+   "movies": 1776,
+   "shows": 1540
   },
   "wki": {
    "name": "Rakuten TV",
-   "movies": 3273,
+   "movies": 3271,
    "shows": 32
   },
   "pwp": {
    "name": "Pilot WP",
-   "movies": 3141,
+   "movies": 3140,
    "shows": 134
   },
   "plp": {
    "name": "Player",
-   "movies": 2671,
+   "movies": 2665,
    "shows": 601
   },
   "plx": {
    "name": "Plex",
-   "movies": 2363,
+   "movies": 2350,
    "shows": 323
   },
   "prv": {
    "name": "Amazon Prime Video",
-   "movies": 1600,
+   "movies": 1599,
    "shows": 843
   },
   "dnp": {
    "name": "Disney Plus",
-   "movies": 1514,
-   "shows": 905
+   "movies": 1515,
+   "shows": 906
   },
   "mxx": {
    "name": "HBO Max",
-   "movies": 1332,
+   "movies": 1335,
    "shows": 1058
   },
   "pmc": {
    "name": "Premiery Canal+",
-   "movies": 2230,
+   "movies": 2228,
    "shows": 1
   },
   "vtp": {
    "name": "TVP",
    "movies": 1504,
-   "shows": 384
+   "shows": 383
   },
   "pbg": {
    "name": "Polsat Box Go",
-   "movies": 1603,
-   "shows": 230
+   "movies": 1605,
+   "shows": 231
   },
   "jfb": {
    "name": "JustWatch TV Beta",
-   "movies": 1316,
+   "movies": 1315,
    "shows": 58
   },
   "cru": {
@@ -84,32 +84,32 @@
   },
   "cpr": {
    "name": "CANAL+",
-   "movies": 994,
-   "shows": 107
+   "movies": 996,
+   "shows": 108
   },
   "sst": {
    "name": "SkyShowtime",
-   "movies": 565,
-   "shows": 370
-  },
-  "fmz": {
-   "name": "Filmzie",
-   "movies": 890,
-   "shows": 0
+   "movies": 567,
+   "shows": 369
   },
   "sml": {
    "name": "Sky Showtime Amazon Channel",
    "movies": 530,
    "shows": 353
   },
+  "fmz": {
+   "name": "Filmzie",
+   "movies": 820,
+   "shows": 0
+  },
   "cbo": {
    "name": "Cinobo",
-   "movies": 750,
+   "movies": 751,
    "shows": 28
   },
   "flb": {
    "name": "FILMBOX+ Stream",
-   "movies": 715,
+   "movies": 716,
    "shows": 62
   },
   "afx": {
@@ -124,7 +124,7 @@
   },
   "bsm": {
    "name": "Bloodstream",
-   "movies": 400,
+   "movies": 402,
    "shows": 0
   },
   "ctx": {
@@ -144,13 +144,13 @@
   },
   "gdc": {
    "name": "GuideDoc",
-   "movies": 247,
+   "movies": 248,
    "shows": 0
   },
   "mgl": {
    "name": "Magellan TV",
-   "movies": 104,
-   "shows": 87
+   "movies": 105,
+   "shows": 86
   },
   "mvm": {
    "name": "MovieMe",
@@ -182,20 +182,20 @@
    "movies": 56,
    "shows": 1
   },
-  "cts": {
-   "name": "Curiosity Stream",
-   "movies": 20,
-   "shows": 30
-  },
   "pij": {
    "name": "Pijama Films",
    "movies": 50,
    "shows": 0
   },
+  "cts": {
+   "name": "Curiosity Stream",
+   "movies": 18,
+   "shows": 29
+  },
   "wow": {
    "name": "WOW Presents Plus",
-   "movies": 3,
-   "shows": 45
+   "movies": 4,
+   "shows": 43
   },
   "eve": {
    "name": "Eventive",
@@ -224,7 +224,7 @@
   },
   "art": {
    "name": "Arte",
-   "movies": 18,
+   "movies": 17,
    "shows": 7
   },
   "atf": {
