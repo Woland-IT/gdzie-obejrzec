@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-18T10:49:58Z",
- "count": 24104,
+ "updated": "2026-12-19T10:21:46Z",
+ "count": 23880,
  "per_provider": {
   "amz": {
    "name": "Amazon Video",
-   "movies": 4224,
+   "movies": 4228,
    "shows": 185
   },
   "itu": {
    "name": "Apple TV Store",
-   "movies": 4037,
+   "movies": 3998,
    "shows": 0
   },
   "cda": {
    "name": "CDA Premium",
-   "movies": 2927,
-   "shows": 619
-  },
-  "nfx": {
-   "name": "Netflix",
-   "movies": 1794,
-   "shows": 1539
+   "movies": 2926,
+   "shows": 620
   },
   "plp": {
    "name": "Player",
-   "movies": 2728,
-   "shows": 598
+   "movies": 2734,
+   "shows": 597
+  },
+  "nfx": {
+   "name": "Netflix",
+   "movies": 1790,
+   "shows": 1539
   },
   "wki": {
    "name": "Rakuten TV",
-   "movies": 3261,
+   "movies": 3259,
    "shows": 31
   },
   "pwp": {
    "name": "Pilot WP",
-   "movies": 3130,
-   "shows": 131
+   "movies": 3132,
+   "shows": 127
   },
   "plx": {
    "name": "Plex",
-   "movies": 2380,
+   "movies": 2349,
    "shows": 318
   },
   "prv": {
    "name": "Amazon Prime Video",
-   "movies": 1606,
-   "shows": 845
+   "movies": 1603,
+   "shows": 844
   },
   "mxx": {
    "name": "HBO Max",
-   "movies": 1343,
+   "movies": 1349,
    "shows": 1058
   },
   "dnp": {
    "name": "Disney Plus",
-   "movies": 1515,
+   "movies": 1513,
    "shows": 878
   },
   "pmc": {
    "name": "Premiery Canal+",
-   "movies": 2244,
+   "movies": 2250,
    "shows": 1
   },
   "pbg": {
    "name": "Polsat Box Go",
-   "movies": 1608,
-   "shows": 281
+   "movies": 1611,
+   "shows": 283
   },
   "vtp": {
    "name": "TVP",
-   "movies": 1506,
-   "shows": 383
+   "movies": 1505,
+   "shows": 387
   },
   "jfb": {
    "name": "JustWatch TV Beta",
@@ -80,31 +80,31 @@
   "cru": {
    "name": "Crunchyroll",
    "movies": 103,
-   "shows": 1082
+   "shows": 1083
   },
   "cpr": {
    "name": "CANAL+",
-   "movies": 986,
+   "movies": 1002,
    "shows": 109
   },
   "sst": {
    "name": "SkyShowtime",
-   "movies": 566,
+   "movies": 567,
    "shows": 370
-  },
-  "fmz": {
-   "name": "Filmzie",
-   "movies": 889,
-   "shows": 0
   },
   "sml": {
    "name": "Sky Showtime Amazon Channel",
    "movies": 530,
    "shows": 352
   },
+  "fmz": {
+   "name": "Filmzie",
+   "movies": 818,
+   "shows": 0
+  },
   "cbo": {
    "name": "Cinobo",
-   "movies": 753,
+   "movies": 756,
    "shows": 28
   },
   "flb": {
@@ -124,7 +124,7 @@
   },
   "bsm": {
    "name": "Bloodstream",
-   "movies": 401,
+   "movies": 398,
    "shows": 0
   },
   "ctx": {
@@ -139,17 +139,12 @@
   },
   "mbi": {
    "name": "MUBI",
-   "movies": 249,
+   "movies": 250,
    "shows": 3
-  },
-  "gdc": {
-   "name": "GuideDoc",
-   "movies": 242,
-   "shows": 0
   },
   "mgl": {
    "name": "Magellan TV",
-   "movies": 99,
+   "movies": 95,
    "shows": 81
   },
   "mvm": {
@@ -165,22 +160,27 @@
   "sha": {
    "name": "Shahid VIP",
    "movies": 24,
-   "shows": 78
+   "shows": 80
   },
   "fod": {
    "name": "FOUND TV",
-   "movies": 100,
+   "movies": 99,
    "shows": 1
   },
   "dob": {
    "name": "Dobre,bo polskie Amazon Channel",
-   "movies": 101,
+   "movies": 100,
    "shows": 0
   },
   "hoc": {
    "name": "Hoichoi",
    "movies": 35,
-   "shows": 48
+   "shows": 49
+  },
+  "pij": {
+   "name": "Pijama Films",
+   "movies": 83,
+   "shows": 0
   },
   "kil": {
    "name": "Kino Orient Amazon Channel",
@@ -194,28 +194,23 @@
   },
   "cts": {
    "name": "Curiosity Stream",
-   "movies": 19,
-   "shows": 36
-  },
-  "pij": {
-   "name": "Pijama Films",
-   "movies": 50,
-   "shows": 0
+   "movies": 21,
+   "shows": 31
   },
   "grj": {
    "name": "GRJNGO Westerny Amazon Channel",
-   "movies": 48,
-   "shows": 0
-  },
-  "trs": {
-   "name": "True Story",
-   "movies": 47,
+   "movies": 49,
    "shows": 0
   },
   "dkk": {
    "name": "Dekkoo",
    "movies": 36,
    "shows": 10
+  },
+  "trs": {
+   "name": "True Story",
+   "movies": 46,
+   "shows": 0
   },
   "wow": {
    "name": "WOW Presents Plus",
@@ -224,23 +219,23 @@
   },
   "kbo": {
    "name": "KableOne",
-   "movies": 38,
+   "movies": 37,
    "shows": 2
   },
   "eve": {
    "name": "Eventive",
-   "movies": 40,
+   "movies": 39,
    "shows": 0
   },
   "cos": {
    "name": "Cosmogo Amazon Channel",
    "movies": 16,
-   "shows": 17
+   "shows": 18
   },
   "art": {
    "name": "Arte",
-   "movies": 15,
-   "shows": 9
+   "movies": 18,
+   "shows": 7
   },
   "atf": {
    "name": "Artify",
