@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T10:24:43Z",
- "count": 23882,
+ "updated": "2026-12-21T12:15:38Z",
+ "count": 23901,
  "per_provider": {
   "amz": {
    "name": "Amazon Video",
@@ -9,18 +9,18 @@
   },
   "itu": {
    "name": "Apple TV Store",
-   "movies": 3996,
+   "movies": 4014,
    "shows": 0
   },
   "cda": {
    "name": "CDA Premium",
-   "movies": 2925,
-   "shows": 620
+   "movies": 2924,
+   "shows": 621
   },
   "plp": {
    "name": "Player",
-   "movies": 2734,
-   "shows": 594
+   "movies": 2733,
+   "shows": 595
   },
   "nfx": {
    "name": "Netflix",
@@ -29,17 +29,17 @@
   },
   "wki": {
    "name": "Rakuten TV",
-   "movies": 3257,
+   "movies": 3258,
    "shows": 31
   },
   "pwp": {
    "name": "Pilot WP",
-   "movies": 3133,
-   "shows": 128
+   "movies": 3132,
+   "shows": 129
   },
   "plx": {
    "name": "Plex",
-   "movies": 2341,
+   "movies": 2367,
    "shows": 319
   },
   "prv": {
@@ -47,25 +47,25 @@
    "movies": 1605,
    "shows": 844
   },
-  "mxx": {
-   "name": "HBO Max",
-   "movies": 1348,
-   "shows": 1059
-  },
   "dnp": {
    "name": "Disney Plus",
    "movies": 1513,
-   "shows": 878
+   "shows": 879
+  },
+  "mxx": {
+   "name": "HBO Max",
+   "movies": 1346,
+   "shows": 1001
   },
   "pmc": {
    "name": "Premiery Canal+",
-   "movies": 2235,
+   "movies": 2222,
    "shows": 1
   },
   "pbg": {
    "name": "Polsat Box Go",
-   "movies": 1612,
-   "shows": 281
+   "movies": 1610,
+   "shows": 282
   },
   "vtp": {
    "name": "TVP",
@@ -84,23 +84,23 @@
   },
   "cpr": {
    "name": "CANAL+",
-   "movies": 986,
+   "movies": 987,
    "shows": 109
   },
   "sst": {
    "name": "SkyShowtime",
-   "movies": 566,
-   "shows": 370
-  },
-  "sml": {
-   "name": "Sky Showtime Amazon Channel",
-   "movies": 529,
-   "shows": 353
+   "movies": 569,
+   "shows": 371
   },
   "fmz": {
    "name": "Filmzie",
-   "movies": 823,
+   "movies": 892,
    "shows": 0
+  },
+  "sml": {
+   "name": "Sky Showtime Amazon Channel",
+   "movies": 532,
+   "shows": 354
   },
   "cbo": {
    "name": "Cinobo",
@@ -124,7 +124,7 @@
   },
   "bsm": {
    "name": "Bloodstream",
-   "movies": 397,
+   "movies": 398,
    "shows": 0
   },
   "ctx": {
@@ -144,8 +144,8 @@
   },
   "mgl": {
    "name": "Magellan TV",
-   "movies": 94,
-   "shows": 79
+   "movies": 81,
+   "shows": 75
   },
   "mvm": {
    "name": "MovieMe",
@@ -160,37 +160,42 @@
   "sha": {
    "name": "Shahid VIP",
    "movies": 25,
-   "shows": 85
+   "shows": 87
+  },
+  "fod": {
+   "name": "FOUND TV",
+   "movies": 108,
+   "shows": 1
   },
   "dob": {
    "name": "Dobre,bo polskie Amazon Channel",
    "movies": 100,
    "shows": 0
   },
-  "fod": {
-   "name": "FOUND TV",
-   "movies": 99,
-   "shows": 1
+  "pij": {
+   "name": "Pijama Films",
+   "movies": 84,
+   "shows": 0
+  },
+  "kil": {
+   "name": "Kino Orient Amazon Channel",
+   "movies": 84,
+   "shows": 0
   },
   "hoc": {
    "name": "Hoichoi",
    "movies": 35,
    "shows": 49
   },
-  "pij": {
-   "name": "Pijama Films",
-   "movies": 83,
-   "shows": 0
-  },
-  "kil": {
-   "name": "Kino Orient Amazon Channel",
-   "movies": 81,
-   "shows": 0
-  },
   "dsv": {
    "name": "DOCSVILLE",
    "movies": 57,
    "shows": 1
+  },
+  "cts": {
+   "name": "Curiosity Stream",
+   "movies": 20,
+   "shows": 30
   },
   "grj": {
    "name": "GRJNGO Westerny Amazon Channel",
@@ -209,22 +214,17 @@
   },
   "wow": {
    "name": "WOW Presents Plus",
-   "movies": 4,
-   "shows": 41
-  },
-  "cts": {
-   "name": "Curiosity Stream",
-   "movies": 20,
-   "shows": 23
+   "movies": 3,
+   "shows": 40
   },
   "eve": {
    "name": "Eventive",
-   "movies": 41,
+   "movies": 43,
    "shows": 0
   },
   "kbo": {
    "name": "KableOne",
-   "movies": 37,
+   "movies": 36,
    "shows": 2
   },
   "cos": {
@@ -234,8 +234,8 @@
   },
   "art": {
    "name": "Arte",
-   "movies": 18,
-   "shows": 8
+   "movies": 19,
+   "shows": 7
   },
   "atf": {
    "name": "Artify",
@@ -250,7 +250,7 @@
   "cfp": {
    "name": "CaixaForum+",
    "movies": 4,
-   "shows": 0
+   "shows": 1
   },
   "jfl": {
    "name": "Jolt Film",
