@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-23T12:27:24Z",
- "count": 23734,
+ "updated": "2026-12-24T11:55:51Z",
+ "count": 23756,
  "per_provider": {
   "amz": {
    "name": "Amazon Video",
-   "movies": 4214,
+   "movies": 4218,
    "shows": 186
   },
   "itu": {
    "name": "Apple TV Store",
-   "movies": 3989,
+   "movies": 3994,
    "shows": 0
   },
   "cda": {
    "name": "CDA Premium",
-   "movies": 2838,
-   "shows": 624
+   "movies": 2839,
+   "shows": 625
   },
   "nfx": {
    "name": "Netflix",
-   "movies": 1790,
+   "movies": 1791,
    "shows": 1540
   },
   "plp": {
    "name": "Player",
-   "movies": 2705,
-   "shows": 596
-  },
-  "pwp": {
-   "name": "Pilot WP",
-   "movies": 3111,
-   "shows": 134
+   "movies": 2703,
+   "shows": 593
   },
   "wki": {
    "name": "Rakuten TV",
-   "movies": 3235,
-   "shows": 5
+   "movies": 3244,
+   "shows": 31
+  },
+  "pwp": {
+   "name": "Pilot WP",
+   "movies": 3120,
+   "shows": 132
   },
   "plx": {
    "name": "Plex",
-   "movies": 2358,
-   "shows": 319
+   "movies": 2356,
+   "shows": 320
   },
   "prv": {
    "name": "Amazon Prime Video",
-   "movies": 1607,
-   "shows": 844
+   "movies": 1605,
+   "shows": 837
   },
   "dnp": {
    "name": "Disney Plus",
@@ -54,27 +54,27 @@
   },
   "mxx": {
    "name": "HBO Max",
-   "movies": 1357,
+   "movies": 1358,
    "shows": 998
   },
   "pmc": {
    "name": "Premiery Canal+",
-   "movies": 2249,
+   "movies": 2308,
    "shows": 1
   },
   "pbg": {
    "name": "Polsat Box Go",
-   "movies": 1762,
-   "shows": 285
+   "movies": 1760,
+   "shows": 284
   },
   "vtp": {
    "name": "TVP",
-   "movies": 1505,
+   "movies": 1507,
    "shows": 389
   },
   "jfb": {
    "name": "JustWatch TV Beta",
-   "movies": 1313,
+   "movies": 1314,
    "shows": 58
   },
   "cru": {
@@ -84,7 +84,7 @@
   },
   "cpr": {
    "name": "CANAL+",
-   "movies": 997,
+   "movies": 1008,
    "shows": 109
   },
   "sst": {
@@ -94,17 +94,17 @@
   },
   "sml": {
    "name": "Sky Showtime Amazon Channel",
-   "movies": 534,
+   "movies": 535,
    "shows": 354
   },
   "fmz": {
    "name": "Filmzie",
-   "movies": 835,
+   "movies": 797,
    "shows": 0
   },
   "cbo": {
    "name": "Cinobo",
-   "movies": 756,
+   "movies": 761,
    "shows": 29
   },
   "flb": {
@@ -124,7 +124,7 @@
   },
   "bsm": {
    "name": "Bloodstream",
-   "movies": 398,
+   "movies": 399,
    "shows": 0
   },
   "ctx": {
@@ -139,7 +139,7 @@
   },
   "mbi": {
    "name": "MUBI",
-   "movies": 255,
+   "movies": 256,
    "shows": 3
   },
   "mgl": {
@@ -157,6 +157,11 @@
    "movies": 0,
    "shows": 142
   },
+  "pij": {
+   "name": "Pijama Films",
+   "movies": 121,
+   "shows": 0
+  },
   "sha": {
    "name": "Shahid VIP",
    "movies": 24,
@@ -169,12 +174,7 @@
   },
   "dob": {
    "name": "Dobre,bo polskie Amazon Channel",
-   "movies": 100,
-   "shows": 0
-  },
-  "pij": {
-   "name": "Pijama Films",
-   "movies": 90,
+   "movies": 101,
    "shows": 0
   },
   "kil": {
@@ -189,27 +189,27 @@
   },
   "dsv": {
    "name": "DOCSVILLE",
-   "movies": 56,
+   "movies": 57,
    "shows": 1
+  },
+  "cts": {
+   "name": "Curiosity Stream",
+   "movies": 17,
+   "shows": 33
   },
   "grj": {
    "name": "GRJNGO Westerny Amazon Channel",
    "movies": 49,
    "shows": 0
   },
-  "cts": {
-   "name": "Curiosity Stream",
-   "movies": 16,
-   "shows": 32
+  "eve": {
+   "name": "Eventive",
+   "movies": 46,
+   "shows": 0
   },
   "trs": {
    "name": "True Story",
    "movies": 46,
-   "shows": 0
-  },
-  "eve": {
-   "name": "Eventive",
-   "movies": 45,
    "shows": 0
   },
   "dkk": {
@@ -219,22 +219,22 @@
   },
   "wow": {
    "name": "WOW Presents Plus",
-   "movies": 4,
+   "movies": 3,
    "shows": 39
   },
   "kbo": {
    "name": "KableOne",
-   "movies": 35,
+   "movies": 34,
    "shows": 2
   },
   "art": {
    "name": "Arte",
    "movies": 20,
-   "shows": 10
+   "shows": 8
   },
   "cos": {
    "name": "Cosmogo Amazon Channel",
-   "movies": 7,
+   "movies": 6,
    "shows": 16
   },
   "atf": {
@@ -249,7 +249,7 @@
   },
   "cfp": {
    "name": "CaixaForum+",
-   "movies": 4,
+   "movies": 3,
    "shows": 1
   },
   "jfl": {
